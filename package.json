@@ -10,8 +10,15 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
+    "@nuxtjs/tailwindcss": "^6.14.0",
+    "@pinia/nuxt": "^0.11.3",
+    "@vite-pwa/nuxt": "^1.1.1",
+    "@vueuse/core": "^14.2.1",
+    "@vueuse/nuxt": "^14.2.1",
     "nuxt": "^4.4.2",
-    "vue": "^3.5.30",
-    "vue-router": "^5.0.4"
+    "pinia": "^3.0.4",
+    "socket.io-client": "^4.8.3",
+    "tailwindcss": "^3.4.19",
+    "vue": "^3.5.30"
   }
 }
